@@ -1,0 +1,38 @@
+{
+  "name": "station-overview",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsx src/apps/frontend/build/build.ts",
+    "frontend:build": "tsx src/apps/frontend/build/build.ts",
+    "frontend:dev": "tsx src/apps/frontend/dev/dev.ts",
+    "update": "tsx src/apps/update/index.ts --live",
+    "test": "jest --env=jsdom --coverage --runInBand"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/willi84/station-overview.git"
+  },
+  "author": "Robert Willemelis",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/willi84/station-overview/issues"
+  },
+  "homepage": "https://github.com/willi84/station-overview#readme",
+  "description": "",
+  "dependencies": {
+    "jest": "^29.6.2",
+    "node-html-parser": "^7.1.0",
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/mock-fs": "^4.13.4",
+    "@types/node": "^25.6.0",
+    "jest-environment-jsdom": "^29.6.2",
+    "mock-fs": "^5.5.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "^5.9.3"
+  }
+}
